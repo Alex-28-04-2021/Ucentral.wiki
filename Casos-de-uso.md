@@ -7,4 +7,4 @@
 | [CU03](CU03-Listar_Productos) | Muestra la lista.   | Alta- [x]Media- Baja |
 | [CU04](CU04-Eliminar_producto) | Elimina productos.   | Alta- [x] Media- Baja |
 | [CU05](CU05-Cancelar_Proceso) | Cancelar el proceso.   | Alta- Media- [x]Baja |
-| [CU05](CU05-Editar_Producto) | Editar el producto.   | Alta- [x]Media- Baja |
+| [CU06](CU05-Editar_Producto) | Editar el producto.   | Alta- [x]Media- Baja |
