@@ -22,5 +22,5 @@
 | Paso | Solución|
 | -----| ---- |
 | 1. Los datos vacíos | 1.1.  Mensaje en pantalla "no hay productos agregados" |
-|  | 3.2.Volver a la pantalla de inicio |
-|  | 3.3. dar boton agregar producto |
+|  | 1.2.Volver a la pantalla de inicio |
+|  | 1.3. dar boton agregar producto |
