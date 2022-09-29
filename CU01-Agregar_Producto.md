@@ -23,7 +23,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-| | verifica que los campos estan diligenciados|
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
+
+| 3. Los datos no son vacíos | 3.1. No almaceno por campo vacio |
 |  | 3.2. Mensaje en pantalla "Datos vacíos"|
 |  | 3.3. Volver a la pantalla de inicio|
