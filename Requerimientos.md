@@ -1,1 +1,2 @@
-.
+| Codigo| Descripcion | Usuario | Desarrollador |
+| -----| ---- | ---- | ---- |
