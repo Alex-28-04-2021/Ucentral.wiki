@@ -15,7 +15,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. mostrar lista |  |
-| 2. Dar click en botón "Lista de productos"| 
+| 2. Dar click en botón "Lista de productos"| 3. Muestra los productos que se crearon en la base de datos |
 
 ## Excepciones
 
