@@ -14,11 +14,11 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
+| 1. Registrar los datos del producto |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| | 4. Validar codigo no sea 0|
+| | 5. Validar que el nombre no sea null|
+| | 6. Validar cantidad no sea 0
 ## Excepciones
 
 | Paso | Solución|
