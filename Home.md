@@ -1,3 +1,1 @@
-Welcome to the Ucentral wiki!
-
-Proyecto inventario de supermecado 
+Un supermercado necesita una aplicacion para hacer un inventario de todos los productos que tiene agregue productos los liste los elimine y los pueda actualizar 
